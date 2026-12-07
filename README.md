@@ -18,7 +18,7 @@
 
 ---
 
-## ✦ What's included
+## ✦ What's included.
 
 | Area | Details |
 |---|---|
